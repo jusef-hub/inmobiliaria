@@ -1,4 +1,4 @@
-export interface Etxebizitza {
+export interface Propietate {
   "id": "string",
   "name": "string",
   "location": {
@@ -13,4 +13,11 @@ export interface Etxebizitza {
   "isForRent": "boolean",
   "rentPrice":  "number",
   "picture": "base64"
+}
+
+export enum PropertyType {
+  Apartment = "APARTMENT",
+  DetachedHouse = "HOUSE",
+  Office = "OFFICE",
+  GaragePlot = "GARAGE_PLOT"
 }
